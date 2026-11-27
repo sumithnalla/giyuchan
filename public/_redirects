@@ -1,0 +1,5 @@
+# Netlify redirects for SPA routing
+/*    /index.html   200
+
+# Additional fallback for all routes
+/api/*  https://your-api-domain.com/api/:splat  200
